@@ -1,0 +1,4 @@
+models/
+examples/*/work/
+__pycache__/
+.venv/

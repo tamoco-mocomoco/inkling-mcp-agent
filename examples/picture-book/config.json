@@ -1,0 +1,12 @@
+{
+  "task": "task.md",
+  "workdir": "work",
+  "mcp_servers": {
+    "imagegen": {
+      "command": "${IMAGEGEN_DIR}/.venv/bin/python",
+      "args": ["${IMAGEGEN_DIR}/mcp_server.py"],
+      "env": { "IMAGEGEN_OUTPUT_DIR": "${WORKDIR}" }
+    }
+  },
+  "allow": ["server_status", "list_presets", "generate_image"]
+}
